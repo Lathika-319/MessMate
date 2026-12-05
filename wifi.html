@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MessMate - Wi-Fi Complaints</title>
+    <link rel="stylesheet" href="wifi.css">
+</head>
+<body>
+
+    <header>
+        <h1>📶 Wi-Fi Support</h1>
+        <p>Report your hostel internet problems</p>
+    </header>
+
+    <main class="container">
+
+        <h2>Report a Wi-Fi Issue</h2>
+        <p>Help us identify and resolve network problems.</p>
+
+        <form id="wifiForm">
+
+            <label for="block">Hostel Block</label>
+            <select id="block" required>
+                <option value="">Select block</option>
+                <option>Block A</option>
+                <option>Block B</option>
+                <option>Block C</option>
+                <option>Other</option>
+            </select>
+
+            <label for="floor">Floor</label>
+            <input type="text" id="floor" placeholder="Example: 2nd Floor" required>
+
+            <label for="issue">Problem Type</label>
+            <select id="issue" required>
+                <option value="">Select problem</option>
+                <option>Very slow internet</option>
+                <option>Wi-Fi not connecting</option>
+                <option>Frequent disconnection</option>
+                <option>No network coverage</option>
+                <option>Other</option>
+            </select>
+
+            <label for="rating">Internet Quality</label>
+            <select id="rating" required>
+                <option value="">Rate your Wi-Fi</option>
+                <option value="5">⭐⭐⭐⭐⭐ Excellent</option>
+                <option value="4">⭐⭐⭐⭐ Good</option>
+                <option value="3">⭐⭐⭐ Average</option>
+                <option value="2">⭐⭐ Poor</option>
+                <option value="1">⭐ Very Poor</option>
+            </select>
+
+            <label for="details">Additional Details</label>
+            <textarea id="details" rows="4"
+                placeholder="Describe your problem..."></textarea>
+
+            <button type="submit">Submit Complaint</button>
+
+            <p id="message"></p>
+
+        </form>
+
+        <a href="dashboard.html" class="back-link">← Back to Dashboard</a>
+
+    </main>
+
+    <script src="wifi.js"></script>
+</body>
+</html>

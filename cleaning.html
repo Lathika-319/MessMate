@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Room Cleaning - MessMate</title>
+    <link rel="stylesheet" href="cleaning.css">
+</head>
+<body>
+
+    <div class="container">
+        <a href="dashboard.html" class="back-link">← Back to Dashboard</a>
+
+        <h1>🧹 Room Cleaning Request</h1>
+        <p>Request cleaning support for your hostel room.</p>
+
+        <form id="cleaningForm">
+
+            <label for="block">Hostel Block</label>
+            <select id="block" required>
+                <option value="">Select Block</option>
+                <option>Block A</option>
+                <option>Block B</option>
+                <option>Block C</option>
+                <option>Other</option>
+            </select>
+
+            <label for="room">Room Number</label>
+            <input type="text" id="room" placeholder="Enter room number" required>
+
+            <label for="cleaningType">Cleaning Required</label>
+            <select id="cleaningType" required>
+                <option value="">Select cleaning type</option>
+                <option>Room Cleaning</option>
+                <option>Bathroom Cleaning</option>
+                <option>Dustbin Collection</option>
+                <option>Deep Cleaning</option>
+                <option>Other</option>
+            </select>
+
+            <label for="lastCleaned">Last Cleaned Date</label>
+            <input type="date" id="lastCleaned" required>
+
+            <label for="details">Additional Details</label>
+            <textarea id="details" placeholder="Describe your cleaning request..."></textarea>
+
+            <button type="submit">Submit Cleaning Request</button>
+
+            <p id="message"></p>
+
+        </form>
+    </div>
+
+    <script src="cleaning.js"></script>
+</body>
+</html>

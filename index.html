@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MessMate - Smart Mess Feedback</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🍽️ MessMate</h1>
+        <p>Making Campus Food Better, One Feedback at a Time.</p>
+    </header>
+
+    <main class="container">
+        <h2>Share Your Meal Experience</h2>
+        <p>Your feedback helps us improve our campus food.</p>
+
+        <form id="feedbackForm">
+
+            <label for="meal">Select Meal</label>
+            <select id="meal" required>
+                <option value="">Choose a meal</option>
+                <option>Breakfast</option>
+                <option>Lunch</option>
+                <option>Snacks</option>
+                <option>Dinner</option>
+            </select>
+
+            <label for="taste">Taste Rating</label>
+            <select id="taste" required>
+                <option value="">Rate taste</option>
+                <option value="5">⭐⭐⭐⭐⭐ Excellent</option>
+                <option value="4">⭐⭐⭐⭐ Good</option>
+                <option value="3">⭐⭐⭐ Average</option>
+                <option value="2">⭐⭐ Poor</option>
+                <option value="1">⭐ Very Poor</option>
+            </select>
+
+            <label for="hygiene">Hygiene Rating</label>
+            <select id="hygiene" required>
+                <option value="">Rate hygiene</option>
+                <option value="5">⭐⭐⭐⭐⭐ Excellent</option>
+                <option value="4">⭐⭐⭐⭐ Good</option>
+                <option value="3">⭐⭐⭐ Average</option>
+                <option value="2">⭐⭐ Poor</option>
+                <option value="1">⭐ Very Poor</option>
+            </select>
+
+            <label for="quality">Food Quality Rating</label>
+            <select id="quality" required>
+                <option value="">Rate food quality</option>
+                <option value="5">⭐⭐⭐⭐⭐ Excellent</option>
+                <option value="4">⭐⭐⭐⭐ Good</option>
+                <option value="3">⭐⭐⭐ Average</option>
+                <option value="2">⭐⭐ Poor</option>
+                <option value="1">⭐ Very Poor</option>
+            </select>
+
+            <label for="comments">Suggestions or Complaints</label>
+            <textarea id="comments" rows="4"
+                placeholder="Tell us how we can improve..."></textarea>
+
+            <button type="submit">Submit Feedback</button>
+
+            <p id="message"></p>
+        </form>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

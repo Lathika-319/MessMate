@@ -1,0 +1,162 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f6fb;
+    color: #26364a;
+    padding: 25px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+}
+
+header {
+    margin-bottom: 30px;
+}
+
+.back-link {
+    display: inline-block;
+    color: #168c88;
+    text-decoration: none;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+header h1 {
+    color: #183d4b;
+    font-size: 30px;
+}
+
+header p {
+    color: #81909e;
+    margin-top: 8px;
+}
+
+/* SUMMARY CARDS */
+
+.summary {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 35px;
+}
+
+.summary-card {
+    background: white;
+    padding: 25px;
+    border-radius: 14px;
+    border-top: 4px solid #168c88;
+    box-shadow: 0 6px 0 #dce5eb,
+                0 12px 20px rgba(0,0,0,0.07);
+    transition: 0.3s;
+}
+
+.summary-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 0 #dce5eb,
+                0 18px 25px rgba(0,0,0,0.12);
+}
+
+.summary-card h3 {
+    color: #81909e;
+    font-size: 14px;
+}
+
+.summary-card p {
+    font-size: 30px;
+    font-weight: bold;
+    color: #168c88;
+    margin-top: 12px;
+}
+
+/* REQUEST SECTIONS */
+
+section {
+    margin-bottom: 30px;
+}
+
+section h2 {
+    color: #183d4b;
+    margin-bottom: 15px;
+    font-size: 21px;
+}
+
+.request-list {
+    display: grid;
+    gap: 15px;
+}
+
+.request-card {
+    background: white;
+    padding: 22px;
+    border-radius: 13px;
+    border-left: 5px solid #168c88;
+    box-shadow: 0 5px 16px rgba(0,0,0,0.06);
+    transition: 0.3s;
+}
+
+.request-card:hover {
+    transform: translateX(5px);
+}
+
+.request-card h3 {
+    color: #183d4b;
+    margin-bottom: 12px;
+}
+
+.request-card p {
+    color: #687b89;
+    font-size: 14px;
+    margin: 8px 0;
+}
+
+/* STATUS LABELS */
+
+.status {
+    display: inline-block;
+    padding: 7px 13px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.pending {
+    background: #fff2d6;
+    color: #a66b00;
+}
+
+.in-progress {
+    background: #e1efff;
+    color: #2673c9;
+}
+
+.resolved,
+.completed {
+    background: #ddf7e9;
+    color: #16875e;
+}
+
+footer {
+    text-align: center;
+    color: #9aa8b3;
+    padding: 25px;
+    font-size: 13px;
+}
+
+@media (max-width: 650px) {
+    body {
+        padding: 15px;
+    }
+
+    .summary {
+        grid-template-columns: 1fr;
+    }
+}

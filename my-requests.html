@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Requests - MessMate</title>
+    <link rel="stylesheet" href="my-requests.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <a href="dashboard.html" class="back-link">← Dashboard</a>
+            <h1>📋 My Requests</h1>
+            <p>Track your hostel service requests</p>
+        </header>
+
+        <div class="summary">
+            <div class="summary-card">
+                <h3>Total Requests</h3>
+                <p id="totalRequests">0</p>
+            </div>
+
+            <div class="summary-card">
+                <h3>In Progress</h3>
+                <p id="inProgress">0</p>
+            </div>
+
+            <div class="summary-card">
+                <h3>Completed</h3>
+                <p id="completed">0</p>
+            </div>
+        </div>
+
+        <section>
+            <h2>📶 Wi-Fi Complaints</h2>
+
+            <div class="request-list" id="wifiRequests">
+                <p>No Wi-Fi complaints yet.</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>🧹 Cleaning Requests</h2>
+
+            <div class="request-list" id="cleaningRequests">
+                <p>No cleaning requests yet.</p>
+            </div>
+        </section>
+
+        <footer>
+            MessMate | Making Hostel Life Better
+        </footer>
+
+    </div>
+
+    <script src="my-requests.js"></script>
+
+</body>
+</html>

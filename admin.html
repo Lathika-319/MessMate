@@ -1,0 +1,201 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MessMate Admin Dashboard</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- LEFT SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="brand">
+            <div class="brand-icon">🍽️</div>
+            <div>
+                <h2>MessMate</h2>
+                <p>Admin Panel</p>
+            </div>
+        </div>
+
+        <p class="menu-title">MAIN MENU</p>
+
+        <nav class="navigation">
+            <a href="#overview" class="nav-link active">🏠 Dashboard</a>
+            <a href="#mess" class="nav-link">🍽️ Mess Feedback</a>
+            <a href="#wifi" class="nav-link">📶 Wi-Fi Complaints</a>
+            <a href="#cleaning" class="nav-link">🧹 Room Cleaning</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="admin-profile">
+                <div class="profile-icon">A</div>
+                <div>
+                    <strong>Administrator</strong>
+                    <small>MessMate Admin</small>
+                </div>
+            </div>
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <h1>Dashboard Overview</h1>
+                <p>Manage hostel services and student feedback</p>
+            </div>
+
+            <div class="admin-badge">🟢 Admin</div>
+        </header>
+
+
+        <!-- STATISTICS -->
+        <section id="overview">
+
+            <div class="section-heading">
+                <h2>Quick Statistics</h2>
+                <p>Current student submissions</p>
+            </div>
+
+            <div class="stats">
+
+                <div class="stat-card mess-card">
+                    <div class="stat-icon">🍽️</div>
+                    <h3>Total Feedback</h3>
+                    <p id="totalFeedback">0</p>
+                    <small>Mess feedback received</small>
+                </div>
+
+                <div class="stat-card rating-card">
+                    <div class="stat-icon">⭐</div>
+                    <h3>Average Rating</h3>
+                    <p id="averageRating">0 / 5</p>
+                    <small>Overall food rating</small>
+                </div>
+
+                <div class="stat-card wifi-card">
+                    <div class="stat-icon">📶</div>
+                    <h3>Wi-Fi Complaints</h3>
+                    <p id="totalWifi">0</p>
+                    <small>Network issues reported</small>
+                </div>
+
+                <div class="stat-card cleaning-card">
+                    <div class="stat-icon">🧹</div>
+                    <h3>Cleaning Requests</h3>
+                    <p id="totalCleaning">0</p>
+                    <small>Cleaning requests received</small>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- MESS FEEDBACK -->
+        <section class="data-section" id="mess">
+
+            <div class="section-heading">
+                <h2>🍽️ Recent Student Feedback</h2>
+                <p>Food quality, taste and hygiene feedback</p>
+            </div>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Meal</th>
+                            <th>Taste</th>
+                            <th>Hygiene</th>
+                            <th>Quality</th>
+                            <th>Comments</th>
+                            <th>Date</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="feedbackTable"></tbody>
+                </table>
+            </div>
+
+        </section>
+
+
+        <!-- WIFI COMPLAINTS -->
+        <section class="data-section" id="wifi">
+
+            <div class="section-heading">
+                <h2>📶 Wi-Fi Complaints</h2>
+                <p>Student network and connectivity issues</p>
+            </div>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Block</th>
+                            <th>Floor</th>
+                            <th>Issue</th>
+                            <th>Rating</th>
+                            <th>Details</th>
+                            <th>Status</th>
+                            <th>Date</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="wifiTable"></tbody>
+                </table>
+            </div>
+
+        </section>
+
+
+        <!-- CLEANING REQUESTS -->
+        <section class="data-section" id="cleaning">
+
+            <div class="section-heading">
+                <h2>🧹 Room Cleaning Requests</h2>
+                <p>Hostel room and bathroom cleaning requests</p>
+            </div>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Block</th>
+                            <th>Room</th>
+                            <th>Cleaning Type</th>
+                            <th>Last Cleaned</th>
+                            <th>Details</th>
+                            <th>Status</th>
+                            <th>Date</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="cleaningTable"></tbody>
+                </table>
+            </div>
+
+        </section>
+
+
+        <footer>
+            <p>🍽️ MessMate | Making Hostel Life Better</p>
+        </footer>
+
+    </main>
+
+</div>
+
+<script src="admin.js"></script>
+
+</body>
+</html>
